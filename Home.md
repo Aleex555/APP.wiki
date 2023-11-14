@@ -1,4 +1,4 @@
-# CrazyDisplay Wiki
+# CrazyDisplay APP Wiki
 ## Introducción
 CrazyDisplay es una aplicación Android diseñada para facilitar la conexión y control de dispositivos a través de una red. La aplicación permite a los usuarios ingresar una dirección IP específica y establecer una conexión para controlar funciones remotas.
 
